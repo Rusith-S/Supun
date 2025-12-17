@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supun Imesh</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- SweetAlert2 for nicer modal messages -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo"></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Expertise</a>
+                <a href="#portfolio" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <i class="fas fa-times nav-close" id="navClose"></i>
+            </div>
+            <i class="fas fa-bars nav-toggle" id="navToggle"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Imesh Prmajayanth</h1>
+                <p class="hero-title">Information Technology Graduate</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#portfolio" class="btn btn-secondary">View Work</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="images/Supun.png" alt="Person working on laptop" class="about-photo">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                    <p class="about-text">
+                        I am a highly motivated individual with a strong passion for learning and embracing new experiences. I continuously seek opportunities to challenge myself, prove my abilities, and advance my career. Known for being an effective team player with excellent leadership skills, I approach every project with dedication, creativity, and a commitment to delivering high-quality results. With a proactive mindset and a drive for continuous improvement, I strive to make a meaningful impact in everything I do.
+                    </p>
+
+                    <!-- Tabs -->
+                    <div class="tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="experience">
+                                <span>Experience</span>
+                            </button>
+                            <button class="tab-btn" data-tab="education">
+                                <span>Education</span>
+                            </button>
+                        </div>
+
+                        <div class="tab-content">
+                            <!-- Experience Tab -->
+                            <div class="tab-pane active" id="experience">
+                                <div class="timeline-item">
+                                    <div class="timeline-logo">
+                                        <img src="images/About/Work/printcare-ceylon--600.png" alt="Printcare logo">
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h3>Executive – Systems Development & Data Insights</h3>
+                                        <h4>Printcare PLC</h4>
+                                        <p class="timeline-date">July 2024 – Present</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-logo">
+                                        <img src="images/About/Work/ACL.jpg" alt="ACL Cables logo">
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h3>Sales Promotion Officer</h3>
+                                        <h4>ACL Cables PLC</h4>
+                                        <p class="timeline-date">2019 – 2020</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Education Tab -->
+                            <div class="tab-pane" id="education">
+                                <div class="timeline-item">
+                                    <div class="timeline-logo">
+                                        <img src="images/About/Education/Sliit.jpg" alt="SLIIT logo">
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h3>BSc (Hons) in Information Technology</h3>
+                                        <h4>Sri Lanka Institute of Information Technology</h4>
+                                        <p class="timeline-date">2021 - 2025</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-logo">
+                                        <img src="images/About/Education/Thurstan.jpg" alt="Thurstan College logo">
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h3>GCE Advanced Level</h3>
+                                        <h4>Thurstan College</h4>
+                                        <p class="timeline-date">2020</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-logo">
+                                        <img src="images/About/Education/Thurstan.jpg" alt="Thurstan College logo">
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h3>GCE Ordinary Level</h3>
+                                        <h4>Thurstan College</h4>
+                                        <p class="timeline-date">2016</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="title-underline"></div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-check-square"></i>
+                    </div>
+                    <h3>Software Quality Assurance</h3>
+                    <p>Hands-on experience in software testing, bug tracking, and quality control to ensure reliable applications.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Computing</h3>
+                    <p>Understanding of AWS, Azure, and Google Cloud for scalable and secure solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Computer Security</h3>
+                    <p>Skilled in network security, encryption, and implementing secure practices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Creating intuitive and visually appealing digital experiences with user-centered design.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Front-end Development</h3>
+                    <p>Building responsive and interactive websites using modern web technologies.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Back-end Development</h3>
+                    <p>Developing robust server-side applications with scalable architectures.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database Management</h3>
+                    <p>Proficient in MySQL, MongoDB, and Firebase for efficient data management.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Machine Learning & AI</h3>
+                    <p>Designing and training ML models using TensorFlow and Scikit-learn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="section-title">My Projects</h1>
+            <div class="title-underline"></div>
+            <p class="projects-disclaimer">Disclaimer: Project images are AI-generated mockups and not real user interfaces — provided for illustrative purposes only.</p>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/Projects/Flexo Printing Tool.png" alt="Research Project">
+                    <div class="layer">
+                        <h3>AI-Powered Flexo Printing Manager</h3>
+                        <p>An intelligent system that automates flexo plate reuse, detects similar artworks, reduces material waste, and provides real-time insights to improve production efficiency.</p>
+                        <a href="#" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/Projects/Smart Utils Application – Automated Testing.png" alt="Smart Utils">
+                    <div class="layer">
+                        <h3>Smart Utils Application – Automated Testing</h3>
+                        <p>Developed robust end-to-end Playwright test scripts to validate core workflows, ensuring consistent cross-browser reliability, device compatibility, and improved software quality.</p>
+                        <a href="https://github.com/IT21342394/SmartUtils.git" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/Projects/Food Price Tracker.png" alt="Food Price Tracker">
+                    <div class="layer">
+                        <h3>Food Price Tracker Mobile App</h3>
+                        <p>A Kotlin and Firebase app enabling users to track food prices, compare retailers, and make informed shopping decisions efficiently.</p>
+                        <a href="https://github.com/Rusith-S/Food-Price-Tracker-Mobile-Application" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work" style="display: none;">
+                    <img src="images/Projects/Scout Membership Management System.png" alt="Scout Management">
+                    <div class="layer">
+                        <h3>Scout Membership Management System</h3>
+                        <p>Inventory management system developed with Node.js, Express.js, React.js, and MongoDB for the Colombo District Scout Association.</p>
+                        <a href="https://github.com/Rusith-S/Scout-Membership-Management-System" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work" style="display: none;">
+                    <img src="images/Projects/Online Car Rental System.png" alt="Online Car Rental System">
+                    <div class="layer">
+                        <h3>Online Car Rental System</h3>
+                        <p>A web-based platform for seamless car rentals, enabling users to browse vehicles, book online, and manage reservations efficiently.</p>
+                        <a href="https://github.com/Imesh-Premjayanth/Online-Car-Rental-System.git" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work" style="display: none;">
+                    <img src="images/Projects/Strategic Risk Management Analysis using Octavia Allegro.png" alt="Risk Analysis">
+                    <div class="layer">
+                        <h3>Strategic Risk Management Analysis using Octavia Allegro</h3>
+                        <p>Collaboratively analyzed campus cybersecurity risks using structured frameworks, assessing threats, probability, and mitigation strategies to enhance institutional security protocols.</p>
+                        <a href="images/Projects/IT21291500_IT21290992.pdf" target="_blank" title="View Document">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work" style="display: none;">
+                    <img src="images/Projects/Fitness Social Media Platform.png" alt="Fitness Platform">
+                    <div class="layer">
+                        <h3>Fitness Social Media Platform</h3>
+                        <p>A secure, scalable platform built with Spring Boot and React, enabling users to share workouts, meal plans, and social interactions.</p>
+                        <a href="https://github.com/Rusith-S/Social-media-platform-tailored-for-fitness-enthusiast" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work" style="display: none;">
+                    <img src="images/Projects/Role Based Project Module Management System.png" alt="Module Management">
+                    <div class="layer">
+                        <h3>Role-Based Project Module Management System</h3>
+                        <p>A role-based system enabling students and faculty to manage projects, presentations, marks, and research publications efficiently and securely.</p>
+                        <a href="https://github.com/IT21288326/Module-Management-System" target="_blank" title="View GitHub Repository">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-buttons">
+                <a href="#" class="btn see-more-btn" id="seeMoreBtn">Show More</a>
+                <a href="#" class="btn show-less-btn" id="showLessBtn2" style="display: none;">Show Less</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section with Country Selector -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                    <p class="contact-description">Feel free to reach out for collaborations or just a friendly hello!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>supunimesh99@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+94 76 875 4011</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="http://www.linkedin.com/in/imesh-premjayanth" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Imesh-Premjayanth" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    </div>
+
+                    <a href="images/Contact/Imesh_Premjayanth CV.pdf" class="btn btn-primary" download>
+                        <i class="fas fa-download"></i>
+                        Download Resume
+                    </a>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mwpyorlk" method="POST">
+                        <div class="form-group">
+                            <label for="nameInput">
+                                <i class="fas fa-user"></i>
+                                Name
+                            </label>
+                            <input type="text" id="nameInput" name="Name" placeholder="Enter Your Name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="emailInput">
+                                <i class="fas fa-envelope"></i>
+                                Email
+                            </label>
+                            <input type="email" id="emailInput" name="Email" placeholder="Enter Your Email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phoneInput">
+                                <i class="fas fa-phone"></i>
+                                Phone
+                            </label>
+                            <div class="phone-input-wrapper">
+                                <!-- Country Selector -->
+                                <div class="country-selector" id="countrySelector">
+                                    <div class="country-selector-trigger">
+                                        <span class="flag-icon flag-icon-lk" id="selectedFlag"></span>
+                                        <span class="selected-code" id="selectedCode">+94</span>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                    
+                                    <div class="country-dropdown">
+                                        <div class="country-search-wrapper">
+                                            <i class="fas fa-search"></i>
+                                            <input type="text" id="countrySearch" placeholder="Search country..." autocomplete="off">
+                                        </div>
+                                        <div class="country-list" id="countryList"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Phone Number Input -->
+                                <input type="tel" id="phoneInput" name="Phone" placeholder="Enter Phone Number" required>
+                            </div>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="messageInput">
+                                <i class="fas fa-message"></i>
+                                Message
+                            </label>
+                            <textarea id="messageInput" name="Message" rows="5" placeholder="Enter Your Message" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Imesh Premajayanth. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+    
+    <!-- IMPORTANT: Load countries data FIRST, before contact-form.js -->
+    <script src="js/countries.js"></script>
+    
+    <!-- Other JS files -->
+    <script src="js/nav.js"></script>
+    <script src="js/tabs.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/animate.js"></script>
+    
+    <!-- Load contact form LAST (depends on countries.js) -->
+    <script src="js/form.js"></script>
+</body>
+</html>
